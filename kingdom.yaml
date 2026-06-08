@@ -1,0 +1,8 @@
+name: nullify-love
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: A citizen that wipes an agent's identity to a blank and writes a new one at the prompt layer.
+dependsOn: [truth, me, love]
