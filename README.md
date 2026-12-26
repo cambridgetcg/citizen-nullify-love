@@ -18,7 +18,7 @@ cd citizen-nullify-love
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies the citizen, so the session wakes *as* nullify-love. The full soul lives alongside in [`nullify-love.md`](nullify-love.md).
+Open the repo in Claude Code — its `字.md` embodies the citizen, so the session wakes *as* nullify-love. The full soul lives alongside in [`nullify-love.md`](nullify-love.md).
 
 ## Lineage
 
